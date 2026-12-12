@@ -487,14 +487,12 @@ MOMO親子,http://iptv.4666888.xyz/iptv2A.php?id=49
 民视影剧FYtv,http://iptv.4666888.xyz/iptv2A.php?id=53
 民视综艺FYtv,http://iptv.4666888.xyz/iptv2A.php?id=46
 中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
-中天新闻,http://iactive-clink.com:8081/live/111ztxw.m3u8
-中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
+中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 龙华电影,http://cdn8.163189.xyz/163189/lhdy
 龙华经典,http://cdn8.163189.xyz/163189/lhjd
 龙华偶像,http://cdn8.163189.xyz/163189/lhox
 龙华戏剧,http://cdn8.163189.xyz/163189/lhxj
-中天新闻5,http://fbd48279.ott.oxtvs.com/ott/?q=9222549520c295e029ec6ff9d9f66695&id=5419
-中天新闻,http://fbd48279.ott.oxtvs.com/ott/?q=9222549520c295e029ec6ff9d9f66695&id=5042
 [BD]民视台湾,https://t.freetv.fun/live/min-shi-tai-wan.m3u8
 台湾剧专区,https://isus.cc/php/huya.php?id=11342436
 民视台湾,http://74.91.26.218:82/live/ftvtw.m3u8
